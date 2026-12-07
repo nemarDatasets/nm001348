@@ -1,0 +1,22 @@
+{
+  "TaskName": "sptms",
+  "TaskDescription": "Initial iTBS visit (V1): 25-minute post-iTBS (T25, Cohort 1) single-pulse M1 TMS-EEG (-500 to +999 ms epochs at 1000 Hz, 120% RMT).",
+  "InstitutionName": "Beth Israel Deaconess Medical Center",
+  "InstitutionAddress": "Boston, MA, USA",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 60,
+  "EEGReference": "Common average reference (EEGLAB preprocessed cortical EEG)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "International 10-10 scalp system (TMS-compatible EEG cap)",
+  "RecordingType": "epoched",
+  "RecordingDuration": 87.0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "EpochLength": 1.5
+}

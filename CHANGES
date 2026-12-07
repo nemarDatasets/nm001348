@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS derivative conversion of all 350 preprocessed resting-state EEG (250 Hz) and single-pulse M1 TMS-EEG (1000 Hz) recordings across all 52 participants (28 Cohort 1 + 24 Cohort 2) from Zenodo 10.5281/zenodo.19238430 (Ning et al., 2026, PLOS Computational Biology 10.1371/journal.pcbi.1014154, CC-BY-4.0) with verbatim BIDMC IRB approval and 4-file derivatives/neuralreport QC.

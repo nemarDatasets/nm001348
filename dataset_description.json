@@ -1,0 +1,40 @@
+{
+  "Name": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Matthew Ning",
+    "Haoqi Sun",
+    "Brice Passera",
+    "Duygu Bagci Das",
+    "Brandon Westover",
+    "Alvaro Pascual-Leone",
+    "Emiliano Santarnecchi",
+    "Mouhsin M Shafi",
+    "Recep Ozdemir"
+  ],
+  "Version": "1.0.0",
+  "GeneratedBy": [
+    {
+      "Name": "BIDMC EEGLAB rsEEG & TMS-EEG preprocessing pipeline (Ning et al., 2026)",
+      "Description": "Artifact-cleaned, average-referenced EEGLAB cortical EEG derivatives: 10.0 s eyes-open pre-iTBS resting-state EEG epochs at 250 Hz (rsEEG) and -500 to +999 ms single-pulse M1 TMS-evoked potential epochs at 1000 Hz (iTBS_V1 and iTBS_V2)."
+    }
+  ],
+  "HowToAcknowledge": "Please cite Ning et al. (2026, PLOS Computational Biology, https://doi.org/10.1371/journal.pcbi.1014154) and Zenodo https://doi.org/10.5281/zenodo.19238430.",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.19238430",
+      "URL": "https://doi.org/10.5281/zenodo.19238430",
+      "Version": "2"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pcbi.1014154",
+    "https://doi.org/10.5281/zenodo.19238430",
+    "https://github.com/NoPenguinsLand/TMS-EEG-Machine-Learning-PLOS-CompBio"
+  ],
+  "EthicsApprovals": [
+    "In accordance with the Declaration of Helsinki, experimental protocols and voluntary participation procedures were explained to all participants before they gave their written informed consent for the study. All questionnaires and procedures were approved by the Institutional Review Board of the Beth Israel Deaconess Medical Center, Boston, MA."
+  ]
+}

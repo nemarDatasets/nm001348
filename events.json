@@ -1,0 +1,21 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds within the concatenated epoched recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Epoch window duration (10.0 s for task-rest; 1.5 s for task-sptms; 0.0 s for TMS pulse)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Preprocessed resting-state EEG epoch window or single-pulse M1 TMS-EEG epoch/pulse marker",
+    "Levels": {
+      "eyes_open_rest_epoch": "10.0 s (2500 samples at 250 Hz) preprocessed eyes-open resting-state EEG epoch recorded prior to iTBS",
+      "tms_epoch_window": "1.5 s (-500 to +999 ms, 1500 samples at 1000 Hz) preprocessed single-pulse M1 TMS-EEG epoch",
+      "single_pulse_m1_tms": "Single-pulse TMS delivery to left primary motor cortex (M1 hotspot at 120% RMT, 0 ms = +0.500 s into each epoch)"
+    }
+  },
+  "sample": {
+    "Description": "Zero-based sample index within the BrainVision recording"
+  }
+}

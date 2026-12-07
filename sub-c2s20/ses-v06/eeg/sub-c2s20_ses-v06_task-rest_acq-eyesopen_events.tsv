@@ -1,0 +1,7 @@
+onset	duration	trial_type	sample
+0.000000	10.000000	eyes_open_rest_epoch	0
+10.000000	10.000000	eyes_open_rest_epoch	2500
+20.000000	10.000000	eyes_open_rest_epoch	5000
+30.000000	10.000000	eyes_open_rest_epoch	7500
+40.000000	10.000000	eyes_open_rest_epoch	10000
+50.000000	10.000000	eyes_open_rest_epoch	12500

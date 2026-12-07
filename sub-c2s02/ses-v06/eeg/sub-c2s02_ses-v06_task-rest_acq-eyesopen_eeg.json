@@ -1,0 +1,22 @@
+{
+  "TaskName": "rest",
+  "TaskDescription": "Pre-iTBS baseline eyes-open resting-state EEG segmented into 10.0 s epochs at 250 Hz (recorded for 3 minutes after baseline single-pulse TMS and prior to iTBS; Ning et al., 2026).",
+  "InstitutionName": "Beth Israel Deaconess Medical Center",
+  "InstitutionAddress": "Boston, MA, USA",
+  "SamplingFrequency": 250.0,
+  "PowerLineFrequency": 60,
+  "EEGReference": "Common average reference (EEGLAB preprocessed cortical EEG)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "International 10-10 scalp system (TMS-compatible EEG cap)",
+  "RecordingType": "epoched",
+  "RecordingDuration": 140.0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "EEGChannelCount": 60,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "EpochLength": 10.0
+}

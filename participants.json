@@ -1,0 +1,18 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant ID for the 28 Cohort 1 (sub-c1s001..sub-c1s048) and 24 Cohort 2 (sub-c2s01..sub-c2s24) participants"
+  },
+  "study_cohort": {
+    "Description": "Independent BIDMC sham-controlled test-retest study cohort",
+    "Levels": {
+      "Cohort1": "BIDMC Cohort 1 test-retest study collected 2018-2021 (N=28 healthy right-handed adults)",
+      "Cohort2": "BIDMC Cohort 2 test-retest study collected 2016-2019 (N=24 healthy right-handed adults)"
+    }
+  },
+  "n_rest_runs": {
+    "Description": "Number of pre-iTBS eyes-open resting-state EEG runs (task-rest)"
+  },
+  "n_sptms_runs": {
+    "Description": "Number of single-pulse M1 TMS-EEG runs across baseline and post-iTBS blocks (task-sptms)"
+  }
+}
