@@ -1,0 +1,96 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Matthew Ning": {},
+    "Haoqi Sun": {},
+    "Brice Passera": {},
+    "Duygu Bagci Das": {},
+    "Brandon Westover": {},
+    "Alvaro Pascual-Leone": {
+      "orcid": "0000-0001-8975-0382"
+    },
+    "Emiliano Santarnecchi": {},
+    "Mouhsin M Shafi": {},
+    "Recep Ozdemir": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19238430",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pcbi.1014154",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001348",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001348",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.18704250",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "10.90 GB (701 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Preprocessed, epoched EEG derivatives from 52 healthy right-handed adults across two independent sham-controlled intermittent theta-burst stimulation (iTBS) test-retest cohorts recorded at Beth Israel Deaconess Medical Center. The dataset contains eyes-open resting-state EEG epochs and single-pulse TMS-evoked potentials from primary motor cortex, recorded before and after iTBS across two visits. It supports machine-learning analyses of whether resting cortical complexity predicts neurophysiological responses to iTBS.",
+  "methods_description": "Resting-state EEG was recorded eyes-open before iTBS and segmented into 10 s epochs at 250 Hz. Single-pulse TMS at 120% resting motor threshold over left M1 was segmented into 1.5 s epochs (-500 to +999 ms) at 1000 Hz, recorded before and at several time points after iTBS. Recordings used a 64-channel TMS-compatible EEG cap. Data were artifact-cleaned and average-referenced in EEGLAB, leaving 59-63 channels per run.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "TMS-EEG"
+    },
+    {
+      "term": "Theta-burst stimulation"
+    },
+    {
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "Machine Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069550"
+    },
+    {
+      "term": "resting-state EEG"
+    }
+  ],
+  "source_hash": "47519ab930df8e1020ecf918df0164044a9c1cb5d9aa0cf674a2b03f42ad7f4e"
+}
