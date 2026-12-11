@@ -7,8 +7,8 @@ Automated signal quality and feasibility summary for `Complexity of Resting Cort
 - **Tier**: light
 - **NeuralReport Mode**: metadata_timeline_qc
 - **Subjects Analyzed**: 52
-- **Recordings Loaded**: 350 / 350
-- **Total Recording Duration**: 15.5528 hours
+- **Recordings Loaded**: 349 / 349
+- **Total Recording Duration**: 15.4994 hours
 - **Sampling Frequencies (Hz)**: 250.0, 1000.0
 - **Channel Counts**: {'min': 59, 'max': 63, 'median': 62.0, 'unique': [59, 60, 61, 62, 63]}
 - **Bad Channel Fraction**: 0.0000

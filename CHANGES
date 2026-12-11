@@ -1,2 +1,6 @@
-1.0.0 2026-12-11
+1.0.1 2026-12-11
+  - Verified against upstream Zenodo 10.5281/zenodo.19238430 (PLOS_Comp_Bio_Data_Anonymized.7z) that Cohort2/iTBS_V2/Sbj08_V6_SP___T20_S11_GMFA.set (49,938,400 B, sha256=6442b9c2859a...) duplicates the 48,384,000 B EEG.data signal array of Cohort2/iTBS_V1/Sbj08_V3_SP__T20_S11_GMFA_New.set (49,938,072 B, sha256=b968e4631f55...); quarantined and omitted the duplicate ses-v06 acq-itbs2post20m run so all 349 retained cortical BrainVision recordings (15.499444 h) have unique signal checksums.
+  - Added .gitattributes non-annex text/HTML rules, refreshed regular-Git 4-file derivatives/neuralreport/ QC for the 349 unique runs, and explicitly documented all 224 omitted peripheral hand-muscle MEP .mat/.adicht files (349 + 1 + 224 = 574 archive files).
+
+1.0.0 2026-12-06
   - Initial BIDS derivative conversion of all 350 preprocessed resting-state EEG (250 Hz) and single-pulse M1 TMS-EEG (1000 Hz) recordings across all 52 participants (28 Cohort 1 + 24 Cohort 2) from Zenodo 10.5281/zenodo.19238430 (Ning et al., 2026, PLOS Computational Biology 10.1371/journal.pcbi.1014154, CC-BY-4.0) with verbatim BIDMC IRB approval and 4-file derivatives/neuralreport QC.
