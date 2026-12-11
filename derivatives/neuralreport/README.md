@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach`.
+Automated signal quality and feasibility summary for `Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta-Burst Stimulation: Preprocessed Resting and TMS-EEG Subset`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

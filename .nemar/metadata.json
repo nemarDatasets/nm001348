@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach",
+  "title": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta-Burst Stimulation: Preprocessed Resting and TMS-EEG Subset",
   "description": "Preprocessed, epoched EEG derivatives from 52 healthy right-handed adults in two independent sham-controlled intermittent theta-burst stimulation (iTBS) test-retest cohorts recorded at Beth Israel Deaconess Medical Center. The dataset contains 10 s eyes-open resting-state EEG epochs and single-pulse TMS-evoked potential epochs over left primary motor cortex, recorded before and at several time points after iTBS. It supports analysis of whether resting cortical complexity predicts neurophysiological responses to iTBS using machine learning.",
   "methods_description": "Data were acquired with a 64-channel TMS-compatible EEG cap. Single-pulse TMS was delivered at 120% resting motor threshold over the left M1 hotspot before and after iTBS (5, 20, 25 and 35 min post, depending on cohort). EEGLAB preprocessing removed artifacts and bad channels, leaving 59-63 channels, and re-referenced to the average. Resting-state epochs are 10 s at 250 Hz. TMS epochs span -500 to +999 ms at 1000 Hz. Files were converted to BrainVision format.",
   "license": "CC-BY-4.0",

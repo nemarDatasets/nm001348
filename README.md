@@ -1,10 +1,10 @@
-# Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach
+# Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta-Burst Stimulation: Preprocessed Resting and TMS-EEG Subset
 
 ## Dataset overview
 
 Preprocessed epoched resting-state EEG (`task-rest`) and single-pulse primary motor cortex (M1) TMS-evoked potential EEG (`task-sptms`) derivative recordings (`DatasetType: "derivative"`, `RecordingType: "epoched"`, converted from EEGLAB `.set` files in `PLOS_Comp_Bio_Data_Anonymized.7z` to `IEEE_FLOAT_32` BrainVision `.vhdr/.vmrk/.eeg` in `uV`) across all `52` healthy right-handed adult participants (`349` unique runs retained) from two independent sham-controlled intermittent theta-burst stimulation (iTBS) test-retest reliability cohorts collected at Beth Israel Deaconess Medical Center (BIDMC, Boston, MA):
 
-- Upstream Zenodo release (`Authors` & `Name`): Matthew Ning, Haoqi Sun, Brice Passera, Duygu Bagci Das, Brandon Westover, Alvaro Pascual-Leone, Emiliano Santarnecchi, Mouhsin M Shafi, Recep Ozdemir, https://doi.org/10.5281/zenodo.19238430 (`Version: "2"`, `CC-BY-4.0`; concept DOI `10.5281/zenodo.18704250`)
+- Upstream Zenodo release (`Title`, `Authors`, `DOI`): "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach"; Matthew Ning, Haoqi Sun, Brice Passera, Duygu Bagci Das, Brandon Westover, Alvaro Pascual-Leone, Emiliano Santarnecchi, Mouhsin M Shafi, Recep Ozdemir, https://doi.org/10.5281/zenodo.19238430 (`Version: "2"`, `CC-BY-4.0`; concept DOI `10.5281/zenodo.18704250`)
 - Companion article: Ning et al. (2026), *PLOS Computational Biology*, https://doi.org/10.1371/journal.pcbi.1014154
 
 Total duration across all `349` unique epoched BrainVision recordings is `15.50 hours` (`15.499444 h`) measured from the headers.

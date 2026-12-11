@@ -1,5 +1,5 @@
 {
-  "Name": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach",
+  "Name": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta-Burst Stimulation: Preprocessed Resting and TMS-EEG Subset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -14,7 +14,7 @@
     "Mouhsin M Shafi",
     "Recep Ozdemir"
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "GeneratedBy": [
     {
       "Name": "BIDMC EEGLAB rsEEG & TMS-EEG preprocessing pipeline (Ning et al., 2026)",

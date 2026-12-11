@@ -1,3 +1,6 @@
+1.0.2 2026-12-11
+  - Updated dataset_description.json Name and .nemar/metadata.json title to reflect the Tier-2 preprocessed EEG subset (omitting 224 peripheral MEP files), synced participants.tsv (n_sptms_runs=5 for the participant whose duplicate run was removed in v1.0.1), stored all 349 *_eeg.vhdr text headers as regular Git blobs (mode 100644), and refreshed regular-Git derivatives/neuralreport/ QC.
+
 1.0.1 2026-12-11
   - Verified against upstream Zenodo 10.5281/zenodo.19238430 (PLOS_Comp_Bio_Data_Anonymized.7z) that Cohort2/iTBS_V2/Sbj08_V6_SP___T20_S11_GMFA.set (49,938,400 B, sha256=6442b9c2859a...) duplicates the 48,384,000 B EEG.data signal array of Cohort2/iTBS_V1/Sbj08_V3_SP__T20_S11_GMFA_New.set (49,938,072 B, sha256=b968e4631f55...); quarantined and omitted the duplicate ses-v06 acq-itbs2post20m run so all 349 retained cortical BrainVision recordings (15.499444 h) have unique signal checksums.
   - Added .gitattributes non-annex text/HTML rules, refreshed regular-Git 4-file derivatives/neuralreport/ QC for the 349 unique runs, and explicitly documented all 224 omitted peripheral hand-muscle MEP .mat/.adicht files (349 + 1 + 224 = 574 archive files).

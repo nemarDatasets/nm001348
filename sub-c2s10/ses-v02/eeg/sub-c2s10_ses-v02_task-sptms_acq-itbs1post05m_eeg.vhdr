@@ -1,1 +1,88 @@
-/annex/objects/SHA256E-s1822--4e956a08405f1bdf0e80cf457d573ce9bf84525fe92c80c164dcaafff12c3a3c.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-c2s10_ses-v02_task-sptms_acq-itbs1post05m_eeg.eeg
+MarkerFile=sub-c2s10_ses-v02_task-sptms_acq-itbs1post05m_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=63
+; Sampling interval in microseconds
+SamplingInterval=1000.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=Fz,,0.1,µV
+Ch2=F3,,0.1,µV
+Ch3=F7,,0.1,µV
+Ch4=FT9,,0.1,µV
+Ch5=FC5,,0.1,µV
+Ch6=FC1,,0.1,µV
+Ch7=C3,,0.1,µV
+Ch8=T7,,0.1,µV
+Ch9=TP9,,0.1,µV
+Ch10=CP5,,0.1,µV
+Ch11=CP1,,0.1,µV
+Ch12=Pz,,0.1,µV
+Ch13=P3,,0.1,µV
+Ch14=P7,,0.1,µV
+Ch15=O1,,0.1,µV
+Ch16=Oz,,0.1,µV
+Ch17=O2,,0.1,µV
+Ch18=P4,,0.1,µV
+Ch19=P8,,0.1,µV
+Ch20=TP10,,0.1,µV
+Ch21=CP6,,0.1,µV
+Ch22=CP2,,0.1,µV
+Ch23=Cz,,0.1,µV
+Ch24=C4,,0.1,µV
+Ch25=T8,,0.1,µV
+Ch26=FT10,,0.1,µV
+Ch27=FC6,,0.1,µV
+Ch28=FC2,,0.1,µV
+Ch29=F4,,0.1,µV
+Ch30=F8,,0.1,µV
+Ch31=Fp2,,0.1,µV
+Ch32=AF7,,0.1,µV
+Ch33=AF3,,0.1,µV
+Ch34=AFz,,0.1,µV
+Ch35=F1,,0.1,µV
+Ch36=F5,,0.1,µV
+Ch37=FT7,,0.1,µV
+Ch38=FC3,,0.1,µV
+Ch39=C1,,0.1,µV
+Ch40=C5,,0.1,µV
+Ch41=TP7,,0.1,µV
+Ch42=CP3,,0.1,µV
+Ch43=P1,,0.1,µV
+Ch44=P5,,0.1,µV
+Ch45=PO7,,0.1,µV
+Ch46=PO3,,0.1,µV
+Ch47=POz,,0.1,µV
+Ch48=PO4,,0.1,µV
+Ch49=PO8,,0.1,µV
+Ch50=P6,,0.1,µV
+Ch51=P2,,0.1,µV
+Ch52=CPz,,0.1,µV
+Ch53=CP4,,0.1,µV
+Ch54=TP8,,0.1,µV
+Ch55=C6,,0.1,µV
+Ch56=C2,,0.1,µV
+Ch57=FC4,,0.1,µV
+Ch58=FT8,,0.1,µV
+Ch59=F6,,0.1,µV
+Ch60=AF8,,0.1,µV
+Ch61=AF4,,0.1,µV
+Ch62=F2,,0.1,µV
+Ch63=FCz,,0.1,µV
+
+[Comment]
+
