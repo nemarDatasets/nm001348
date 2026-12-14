@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach",
-  "description": "Preprocessed resting-state and TMS-EEG subset only; peripheral MEP recordings are omitted. Preprocessed, epoched resting-state EEG and single-pulse primary motor cortex TMS-evoked EEG recordings from 52 healthy right-handed adults in two sham-controlled intermittent theta-burst stimulation (iTBS) test-retest cohorts collected at Beth Israel Deaconess Medical Center. The data are artifact-cleaned, average-referenced derivatives of the dataset used to study whether the complexity of resting cortical activity predicts neurophysiological responses to iTBS. They are provided in BIDS with BrainVision format, covering 349 unique runs and about 15.5 hours of recording.",
-  "methods_description": "Recordings were acquired with a 64-channel TMS-compatible scalp EEG cap. Pre-iTBS eyes-open resting EEG was segmented into 10 s epochs at 250 Hz. Single-pulse TMS at 120% resting motor threshold over left M1 was segmented into -500 to +999 ms epochs at 1000 Hz, recorded before and at several time points after iTBS. Bad channels were removed during preprocessing, leaving 59-63 cortical channels per run.",
+  "description": "Preprocessed epoched resting-state EEG and single-pulse primary motor cortex TMS-evoked potential EEG from 52 healthy right-handed adults in two independent sham-controlled intermittent theta-burst stimulation (iTBS) test-retest cohorts collected at Beth Israel Deaconess Medical Center. The derivatives include eyes-open pre-iTBS resting-state epochs and TMS-evoked epochs recorded before and after iTBS. They support machine-learning analyses of whether resting cortical complexity predicts neurophysiological responses to iTBS.",
+  "methods_description": "Recordings were acquired with a 64-channel TMS-compatible scalp EEG cap. Single-pulse TMS was delivered at 120% resting motor threshold over the left M1 hotspot, before and at several time points after iTBS, across test and retest visits. The data were artifact-cleaned and average-referenced in EEGLAB. Bad channels were removed, leaving 59-63 channels per run. Resting-state data were segmented into 10 s epochs at 250 Hz, and TMS-evoked data into -500 to +999 ms epochs at 1000 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,7 +36,7 @@
       "term": "motor cortex"
     },
     {
-      "term": "test-retest reliability"
+      "term": "machine learning"
     },
     {
       "term": "Transcranial Magnetic Stimulation",
@@ -86,7 +86,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "2d437bbc4b1c1a8a10067f9785b6ff3913ec70d203a0cf7ac46d46f152c4da65"
+  "source_hash": "c3956e9c772c9652f469e819ddcd2f0ae44a1ef0d949fe7c291a79d75b903453"
 }
