@@ -1,3 +1,6 @@
+1.0.3 2026-12-14
+  - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
+
 1.0.2 2026-12-11
   - Updated dataset_description.json Name and .nemar/metadata.json title to reflect the Tier-2 preprocessed EEG subset (omitting 224 peripheral MEP files), synced participants.tsv (n_sptms_runs=5 for the participant whose duplicate run was removed in v1.0.1), stored all 349 *_eeg.vhdr text headers as regular Git blobs (mode 100644), and refreshed regular-Git derivatives/neuralreport/ QC.
 

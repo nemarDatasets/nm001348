@@ -1,4 +1,6 @@
-# Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta-Burst Stimulation: Preprocessed Resting and TMS-EEG Subset
+# Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach
+
+Preprocessed resting-state and TMS-EEG subset only; peripheral MEP recordings are omitted.
 
 ## Dataset overview
 
