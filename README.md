@@ -33,3 +33,5 @@ All `28` Cohort 1 participants (`sub-c1s001..sub-c1s048`) and all `24` Cohort 2 
 
 - Licence: `CC-BY-4.0` (matching Zenodo `10.5281/zenodo.19238430`).
 - Ethics approval (from Ning et al., 2026, https://doi.org/10.1371/journal.pcbi.1014154, Materials and methods -> Participants, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "In accordance with the Declaration of Helsinki, experimental protocols and voluntary participation procedures were explained to all participants before they gave their written informed consent for the study. All questionnaires and procedures were approved by the Institutional Review Board of the Beth Israel Deaconess Medical Center, Boston, MA."
+
+The pinned record and companion article’s methods/supplement do not state the original EEG acquisition sampling rates; deposited rates are 250 Hz (resting EEG) and 1000 Hz (TMS-EEG).

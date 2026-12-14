@@ -1,4 +1,5 @@
 1.0.3 2026-12-14
+  - Distinguish documented deposited EEG sampling rates from original acquisition rates not stated in the pinned record or companion methods/supplement.
   - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
 
 1.0.2 2026-12-11
