@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Complexity of Resting Cortical Activity Predicts Neurophysiological Responses to Theta- Burst Stimulation but Fails to Generalize: A Rigorous Machine-Learning Approach",
-  "description": "Preprocessed, artifact-cleaned and average-referenced epoched EEG derivatives from two independent sham-controlled intermittent theta-burst stimulation (iTBS) test-retest cohorts (52 healthy right-handed adults) recorded at Beth Israel Deaconess Medical Center. The dataset includes 10 s eyes-open resting-state epochs and single-pulse TMS-evoked potential epochs from primary motor cortex, recorded before and after iTBS. It supports machine-learning analyses of whether resting cortical complexity predicts neurophysiological responses to theta-burst stimulation.",
-  "methods_description": "A 64-channel TMS-compatible scalp EEG cap was used. Resting-state EEG (eyes open, pre-iTBS) was segmented into 10 s epochs at 250 Hz. Single-pulse TMS at 120% resting motor threshold over left M1 was segmented into -500 to +999 ms epochs at 1000 Hz, before and at several time points after iTBS (5 to 35 min). Bad channels were removed during preprocessing, leaving 59-63 channels per run. Files were converted from EEGLAB .set to BrainVision format.",
+  "description": "Preprocessed, epoched EEG derivatives from 52 healthy right-handed adults across two independent sham-controlled intermittent theta-burst stimulation (iTBS) test-retest cohorts collected at Beth Israel Deaconess Medical Center. The dataset contains eyes-open resting-state EEG epochs recorded before iTBS and single-pulse TMS-evoked potential epochs from primary motor cortex, recorded before and after iTBS. It supports machine-learning analyses of whether resting cortical complexity predicts neurophysiological responses to theta-burst stimulation.",
+  "methods_description": "Data were acquired with a 64-channel TMS-compatible EEG cap. Single-pulse TMS was delivered at 120% resting motor threshold over the left M1 hotspot. Recordings were artifact-cleaned and average-referenced in EEGLAB. Resting-state data were segmented into 10 s epochs at 250 Hz, and TMS-EEG data into -500 to +999 ms epochs at 1000 Hz. Both were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,25 +27,16 @@
       "term": "TMS-EEG"
     },
     {
-      "term": "Theta-burst stimulation"
+      "term": "theta-burst stimulation"
     },
     {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+      "term": "resting-state EEG"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "TMS-evoked potentials"
     },
     {
-      "term": "Machine Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069550"
-    },
-    {
-      "term": "resting-state"
+      "term": "machine learning"
     },
     {
       "term": "motor cortex"
@@ -96,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "536c427f479cac76a3b9240deae3fa5efb15aa1eb33ceff24d92ee767eaf9e2a"
+  "source_hash": "ca31e4658372358f9e65ffd239bfd9eaa504585fa5a874ca8de64fb0ab41e654"
 }
